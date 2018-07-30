@@ -5,3 +5,4 @@
 5. clean the repository: `git clean -x -d -f`
 6. release to maven central: `gradle uploadArchives install`
 7. start next snapshot by bumping version in `version.gradle` and setting `isSnapshot = true`
+8. push to the repository: `git push && git push --tags`
