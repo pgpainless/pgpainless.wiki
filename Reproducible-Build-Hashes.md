@@ -7,6 +7,22 @@ These hashes should match those published to the maven repositories (e.g. [pgpai
 *Releases prior to 1.3.1 were built without static file modes.
 This resulted in the checksum of the 1.2.2 release to mismatch, as I built it on my laptop which used different file permissions.
 
+## 1.3.4
+```
+8faca6c8e898c9849727ce7b57735d48e1200173358f5afd7c031ad5b68c6aed  pgpainless-core/build/libs/pgpainless-core-1.3.4.jar
+4fd7e4dcee1cfdfd5084e9e104c72a4e001de911606633988328086d1f8a6e2d  pgpainless-sop/build/libs/pgpainless-sop-1.3.4.jar
+f4cab411e966f71484ed3e96f9b62c1ee0afe5f1a1d83260f62c723e3da95ea7  pgpainless-cli/build/libs/pgpainless-cli-1.3.4-all.jar
+1caa99dff3c90e10a94149bb1b433f9e900693fb98a5d5498557e4cc945e40dc  pgpainless-cli/build/libs/pgpainless-cli-1.3.4.jar
+```
+
+## 1.3.3
+```
+a25fc73f6d0bd89c2abdf2ecca53fcbcc4ef58c5dee2c88323816c1973794f62  pgpainless-core/build/libs/pgpainless-core-1.3.3.jar
+4fd7e4dcee1cfdfd5084e9e104c72a4e001de911606633988328086d1f8a6e2d  pgpainless-sop/build/libs/pgpainless-sop-1.3.3.jar
+6a13aedb372dc5cac1ca9a4c53d734618557363179027291950e542ff719a71c  pgpainless-cli/build/libs/pgpainless-cli-1.3.3-all.jar
+3c5a151281473e965d646a1bbc509334ea68078b3fc350dba15da4257fb84610  pgpainless-cli/build/libs/pgpainless-cli-1.3.3.jar
+```
+
 ## 1.3.2
 ```
 447b217b1f2ae9fee88163aeea0f78f179a9b39810dbe1d671a6fc5cfc7077f5  pgpainless-core/build/libs/pgpainless-core-1.3.2.jar
