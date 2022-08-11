@@ -7,6 +7,14 @@ These hashes should match those published to the maven repositories (e.g. [pgpai
 *Releases prior to 1.3.1 were built without static file modes.
 This resulted in the checksum of the 1.2.2 release to mismatch, as I built it on my laptop which used different file permissions.
 
+## 1.3.5
+```
+f326b113602b02440c2af51c4c4a8dc8281abc0c01716d2aad1413add5f9cf33  pgpainless-core/build/libs/pgpainless-core-1.3.5.jar
+4fd7e4dcee1cfdfd5084e9e104c72a4e001de911606633988328086d1f8a6e2d  pgpainless-sop/build/libs/pgpainless-sop-1.3.5.jar
+25e6e4574a9dc1c681aa513e82bbce386fa641cc925c6907e46a3d4fe17376cc  pgpainless-cli/build/libs/pgpainless-cli-1.3.5-all.jar
+522929b0f9b5653b8bde6326816ab64fda90ea7426fc1aaca3257d2c6b08deff  pgpainless-cli/build/libs/pgpainless-cli-1.3.5.jar
+```
+
 ## 1.3.4
 ```
 8faca6c8e898c9849727ce7b57735d48e1200173358f5afd7c031ad5b68c6aed  pgpainless-core/build/libs/pgpainless-core-1.3.4.jar
