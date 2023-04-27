@@ -1,5 +1,7 @@
 * Update `CHANGELOG.md` and dependency version in `README.md` and `pgpainless-sop/README.md`
-* If SOP revision bump: Verify that `VersionImpl.SOP_VERSION` is up to date.
+* If SOP revision bump:
+  * Verify that `VersionImpl.SOP_VERSION` is up to date.
+  * Run `pgpainless-cli/rewriteManPages.sh` to keep man pages in sync.
 * Check if code is in good shape -> `gradle check javadocAll`
 * Stable release? -> `git checkout -b release/X.Y`
 * Set the version in `version.gradle`. Don't forget to set `isSnapshot = false`
