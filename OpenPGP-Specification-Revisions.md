@@ -18,6 +18,7 @@ This document describes the use of EdDSA keys with RFC4880.
 
 ## [draft-ietf-openpgp-rfc4880bis](https://datatracker.ietf.org/doc/draft-ietf-openpgp-rfc4880bis/)
 This document described the efforts to standardize OpenPGP v5. It was replaced by `draft-ietf-openpgp-crypto-refresh`.
+It obsoletes RFC5581 and RFC6637.
 
 ## [draft-ietf-openpgp-crypto-refresh](https://datatracker.ietf.org/doc/draft-ietf-openpgp-crypto-refresh/)
 This living document introducing OpenPGP v6 is currently being worked on by the IETF OpenPGP working group.
