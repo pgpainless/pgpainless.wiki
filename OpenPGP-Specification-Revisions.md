@@ -5,7 +5,7 @@ This page is intended to keep track of the various documents.
 This is the old OpenPGP standards specification from 1998. It was obsoleted by RFC4880.
 
 ## [RFC4880 - OpenPGP Message Format](https://datatracker.ietf.org/doc/rfc4880/)
-This document from 2007 is the latest published revision of the OpenPGP standard. It introduced OpenPGP v4.
+This document from 2007 is the latest published revision of the OpenPGP standard.
 
 ## [RFC5581 -  The Camellia Cipher in OpenPGP](https://datatracker.ietf.org/doc/rfc5581/)
 This document specifies the use of the Camellia Cipher with OpenPGP.
