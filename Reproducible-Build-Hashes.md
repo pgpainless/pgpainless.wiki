@@ -20,6 +20,38 @@ This resulted in the checksum of the 1.2.2 release to mismatch, as I built it on
 ***While the `gradle/wrapper/gradle-wrapper.properties` file stated version `6.4-rc1`, some releases were made using gradle 7.5, resulting
 in mismatched checksums for `pgpainless-cli/build/libs/pgpainless-cli-X.Y.Z.jar`.
 
+## 1.6.0
+```
+434b225e5525b3197b8ef45ca79318f91bc5c35948ac88c66f4d03fda3838c72  pgpainless-core/build/libs/pgpainless-core-1.6.0.jar
+4a318162ab4ec36852dee486d1fe131b351c188a2c1958a826112c3e1496b7f4  pgpainless-sop/build/libs/pgpainless-sop-1.6.0.jar
+645870ce3f113aa38566789905286da64e62aa828dcc75846a4baabec23e4ef3  pgpainless-cli/build/libs/pgpainless-cli-1.6.0-all.jar
+002b42bf507f1f4a036cba577806b73a31bc0e85c5645f16fa040c6ae4fe07f9  pgpainless-cli/build/libs/pgpainless-cli-1.6.0.jar
+```
+
+## 1.5.6
+```
+b5bbed19bcc819cd69fb717bef2b99da483e2647efcbdde77055200b1d19d950  pgpainless-core/build/libs/pgpainless-core-1.5.6.jar
+136e8819216661742ea5bb31edd1971c09d5edb2ad77056c5d7f7292433f5692  pgpainless-sop/build/libs/pgpainless-sop-1.5.6.jar
+1342197e53be42d93eeed306b9858dcaab84d4fc55d83c82efa8c860b3f6aa7a  pgpainless-cli/build/libs/pgpainless-cli-1.5.6-all.jar
+6807f6b9acda2ac3aa901be9e009de5d3f161906225c2294a4ec4cd5a1bdbf70  pgpainless-cli/build/libs/pgpainless-cli-1.5.6.jar
+```
+
+## 1.5.5
+```
+3640d722c688f088527e18c94dd67462b344e73281d1697d3a34d2a9b4fb748e  pgpainless-core/build/libs/pgpainless-core-1.5.5.jar
+136e8819216661742ea5bb31edd1971c09d5edb2ad77056c5d7f7292433f5692  pgpainless-sop/build/libs/pgpainless-sop-1.5.5.jar
+c297e81354526e7e23bd239b1b94c7119656851bba3a15da7e5e1614f452cd29  pgpainless-cli/build/libs/pgpainless-cli-1.5.5-all.jar
+2e37da9e760d491ef9edc64604e936e33c608e2ab25f7d232b4557605773b398  pgpainless-cli/build/libs/pgpainless-cli-1.5.5.jar
+```
+
+## 1.5.4
+```
+6ff19c278b73256271b8b5bcaedd3fa13553b6b919194f03c89dd2a4a961d8d0  pgpainless-core/build/libs/pgpainless-core-1.5.4.jar
+136e8819216661742ea5bb31edd1971c09d5edb2ad77056c5d7f7292433f5692  pgpainless-sop/build/libs/pgpainless-sop-1.5.4.jar
+9b8573f5415e9bf0f18c2b8256e29c3915f6219a04376f0ca5baf7d1bfd0e603  pgpainless-cli/build/libs/pgpainless-cli-1.5.4-all.jar
+4082cbde5ab08f1779fbe9dc1bd6f402f1f3b9c384d2c744a5462a777b86bd28  pgpainless-cli/build/libs/pgpainless-cli-1.5.4.jar
+```
+
 ## 1.5.3
 ```
 00d5eff50425db59e644787304a8f3fac8acda88d7d2f09a05844c7b5a8315a2  pgpainless-core/build/libs/pgpainless-core-1.5.3.jar
