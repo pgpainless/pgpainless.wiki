@@ -22,6 +22,30 @@ in mismatched checksums for `pgpainless-cli/build/libs/pgpainless-cli-X.Y.Z.jar`
 
 # 1.6
 
+## 1.6.3
+```
+707ee5e0bae2272730f698849adcf965a22f88dc9dbc660d16ffb283c80c317a  pgpainless-core/build/libs/pgpainless-core-1.6.3.jar
+0c5c9d3be42f2f7d5c0f8bad2eb6e7d5c5b7b40d32413225799b4701e61683aa  pgpainless-sop/build/libs/pgpainless-sop-1.6.3.jar
+48760df23634f5c8a77845469528e84a846e341e1b3646909ea2bc91a04da25a  pgpainless-cli/build/libs/pgpainless-cli-1.6.3-all.jar
+0dfde56d2f84de3aa6ad3e16dbc8cdfc725210b22d24b11ab172a10eb83586eb  pgpainless-cli/build/libs/pgpainless-cli-1.6.3.jar
+```
+
+## 1.6.2
+```
+707ee5e0bae2272730f698849adcf965a22f88dc9dbc660d16ffb283c80c317a  pgpainless-core/build/libs/pgpainless-core-1.6.2.jar
+0c5c9d3be42f2f7d5c0f8bad2eb6e7d5c5b7b40d32413225799b4701e61683aa  pgpainless-sop/build/libs/pgpainless-sop-1.6.2.jar
+fb5666c98481f555d2822afa2c5a8fb4682f27308c1d4c4913c79dc7dfe68883  pgpainless-cli/build/libs/pgpainless-cli-1.6.2-all.jar
+5adeb108ee41333409b4a87d2c571e87316865004e965f88d1a675e2b3e99789  pgpainless-cli/build/libs/pgpainless-cli-1.6.2.jar
+```
+
+## 1.6.1
+```
+fdfb9129c15aeff01d89ab307758e7e4b9a1d5f4d01c30daf6d2ea0a1b932aaf  pgpainless-core/build/libs/pgpainless-core-1.6.1.jar
+3a929adc94a9438e25c8abe1333632e0483416318d0cd6e331e8d2858710ef38  pgpainless-sop/build/libs/pgpainless-sop-1.6.1.jar
+40790ca516eb6030d8eccc9ac3d65fe48484ab59970bc481ac9b2219e7781c25  pgpainless-cli/build/libs/pgpainless-cli-1.6.1-all.jar
+ce1fefdeb252fb85b107136ee887dc500ead88f931239114f5a4cace7ab0856a  pgpainless-cli/build/libs/pgpainless-cli-1.6.1.jar
+```
+
 ## 1.6.0
 ```
 434b225e5525b3197b8ef45ca79318f91bc5c35948ac88c66f4d03fda3838c72  pgpainless-core/build/libs/pgpainless-core-1.6.0.jar
