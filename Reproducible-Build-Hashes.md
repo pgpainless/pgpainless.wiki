@@ -22,6 +22,38 @@ in mismatched checksums for `pgpainless-cli/build/libs/pgpainless-cli-X.Y.Z.jar`
 
 # 1.6
 
+## 1.6.7
+```
+18a6b6809a605705adc573e69be39e4df69bb7bbcb211a25c8a56a187e84d1e9  pgpainless-core/build/libs/pgpainless-core-1.6.7.jar
+03fc785743344bcc9ba6cb0871fea2806aa8bb8ad3c3c7b4d2acc439e4149d99  pgpainless-sop/build/libs/pgpainless-sop-1.6.7.jar
+3fb12028ad85b71614c93f9cde07afed7b65300e7097362aba3465f43a9fec0c  pgpainless-cli/build/libs/pgpainless-cli-1.6.7-all.jar
+70c0ccb71c2b77ccc3cb685029cc72eba39c1c0ef68b505d8dd5296abab3f8ae  pgpainless-cli/build/libs/pgpainless-cli-1.6.7.jar
+```
+
+## 1.6.6
+```
+5ca8f452cce3cb31f6a59d765be923204114b4ecdcb88184ebfec338f7ec5a6c  pgpainless-core/build/libs/pgpainless-core-1.6.6.jar
+0c5c9d3be42f2f7d5c0f8bad2eb6e7d5c5b7b40d32413225799b4701e61683aa  pgpainless-sop/build/libs/pgpainless-sop-1.6.6.jar
+e0fd734b87b753ae94c1fb25d65f847b682d367c1f919dc892e42cf28dc3b7a5  pgpainless-cli/build/libs/pgpainless-cli-1.6.6-all.jar
+d651a08fedfc1d7432de00a950bf18fd4e43bce3353192d67887b101a403c470  pgpainless-cli/build/libs/pgpainless-cli-1.6.6.jar
+```
+
+## 1.6.5
+```
+5ca8f452cce3cb31f6a59d765be923204114b4ecdcb88184ebfec338f7ec5a6c  pgpainless-core/build/libs/pgpainless-core-1.6.5.jar
+0c5c9d3be42f2f7d5c0f8bad2eb6e7d5c5b7b40d32413225799b4701e61683aa  pgpainless-sop/build/libs/pgpainless-sop-1.6.5.jar
+6dd5456283c27be06252c0a08d0dbec6e859597b1dbf4db61357b9bd14bb1a16  pgpainless-cli/build/libs/pgpainless-cli-1.6.5-all.jar
+e4be679ec217e1d47ee28e1ef1de4cb69ae614e8e7ce7ef3b414ee6a94bee73f  pgpainless-cli/build/libs/pgpainless-cli-1.6.5.jar
+```
+
+## 1.6.4
+```
+ce3f8484a1cbe8f0e0bc6576681bde8b07fe071a96237a4420e591bd6fb93aa1  pgpainless-core/build/libs/pgpainless-core-1.6.4.jar
+0c5c9d3be42f2f7d5c0f8bad2eb6e7d5c5b7b40d32413225799b4701e61683aa  pgpainless-sop/build/libs/pgpainless-sop-1.6.4.jar
+91094b6f1d616871e505348128ab60e63941e48ca7c3d27f9745c1d359c1e2bd  pgpainless-cli/build/libs/pgpainless-cli-1.6.4-all.jar
+15b68d301e728511408e9d0d8ae17c01dd0864efd1c00a916578ee9cfa5fd5a4  pgpainless-cli/build/libs/pgpainless-cli-1.6.4.jar
+```
+
 ## 1.6.3
 ```
 707ee5e0bae2272730f698849adcf965a22f88dc9dbc660d16ffb283c80c317a  pgpainless-core/build/libs/pgpainless-core-1.6.3.jar
