@@ -20,6 +20,16 @@ This resulted in the checksum of the 1.2.2 release to mismatch, as I built it on
 ***While the `gradle/wrapper/gradle-wrapper.properties` file stated version `6.4-rc1`, some releases were made using gradle 7.5, resulting
 in mismatched checksums for `pgpainless-cli/build/libs/pgpainless-cli-X.Y.Z.jar`.
 
+# 1.7
+
+## 1.7.0
+```
+281f9e7bf8cdefa979f20a15803e0409eded61a228d3b734c867027cadc4e901  pgpainless-core/build/libs/pgpainless-core-1.7.0.jar
+ee4c7a4ada0cc06c5b3937a47aeefa7fb6027f4acb341480cd312b0b08831e8b  pgpainless-sop/build/libs/pgpainless-sop-1.7.0.jar
+192fce04fd096e2a0dc063cfc1bd6ea94357457ef96edbf3eb7c7bba04fd3fa6  pgpainless-cli/build/libs/pgpainless-cli-1.7.0-all.jar
+33fe82cfdcf78368bdc9441e9a0086b0fe6a001b339c49dcf9a5d1b4b50ff848  pgpainless-cli/build/libs/pgpainless-cli-1.7.0.jar
+```
+
 # 1.6
 
 ## 1.6.7
