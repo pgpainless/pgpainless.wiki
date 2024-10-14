@@ -22,6 +22,14 @@ in mismatched checksums for `pgpainless-cli/build/libs/pgpainless-cli-X.Y.Z.jar`
 
 # 1.7
 
+## 1.7.1
+```
+281f9e7bf8cdefa979f20a15803e0409eded61a228d3b734c867027cadc4e901  pgpainless-core/build/libs/pgpainless-core-1.7.1.jar
+17412c8d3363d635d8544e2ec0615747ce97556c052d20112de6a8fd9aa258ab  pgpainless-sop/build/libs/pgpainless-sop-1.7.1.jar
+ab1dfbf10a096b26a82dc78206891b5f7dabcb863b1a5b5e934534655c8c104c  pgpainless-cli/build/libs/pgpainless-cli-1.7.1-all.jar
+6cf49a9eba172a559869ce7ebe1867ed8d8898e56e0a0cb6ae8cf0abe24e388a  pgpainless-cli/build/libs/pgpainless-cli-1.7.1.jar
+```
+
 ## 1.7.0
 ```
 281f9e7bf8cdefa979f20a15803e0409eded61a228d3b734c867027cadc4e901  pgpainless-core/build/libs/pgpainless-core-1.7.0.jar
