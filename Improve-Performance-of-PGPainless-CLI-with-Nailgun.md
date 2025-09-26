@@ -1,3 +1,5 @@
+_LEGACY - USE NATIVE IMAGE INSTEAD_
+
 When executing a short-lived CLI application written in Java, a huge portion of the runtime is wasted on booting the JVM.
 
 To fix this issue, [nailgun](https://github.com/facebookarchive/nailgun) can be used:
