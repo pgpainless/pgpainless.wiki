@@ -26,5 +26,4 @@ This document describes the use of post-quantum algorithms with OpenPGP.
 
 ***
 
-PGPainless claims to implement RFC4880, RFC6637 and `draft-koch-eddsa-for-openpgp`.
-The developer pledges to add support for RFC9580 as quick as possible.
+PGPainless claims to implement RFC9580, RFC4880, RFC6637 and `draft-koch-eddsa-for-openpgp`.
