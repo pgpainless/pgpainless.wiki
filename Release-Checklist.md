@@ -3,7 +3,7 @@
   * Verify that `VersionImpl.SOP_VERSION` is up to date.
   * Update Spec Revision number in shields.io badge
   * Run `pgpainless-cli/rewriteManPages.sh` to keep man pages in sync.
-* If BC version bump: Check for disabled tests that are now fixed.
+* If BC version bump: Check for disabled tests that are now fixed and rerun [tracing agent to refresh native-image configurations](https://github.com/pgpainless/pgpainless/wiki/Run-tracing%E2%80%90agent-to-collect-native-image-configurations)
 * Check if code is in good shape -> `gradle check javadocAll`
 * Perform a run of the OpenPGP Interoperability Testsuite to rule out any CLI issues
 * If MAJOR or MINOR version bump:
